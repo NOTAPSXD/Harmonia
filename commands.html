@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Commands - Harmonia Discord Music Bot</title>
+    <meta name="description" content="Complete list of commands for Harmonia Discord Music Bot. Music, moderation, and utility commands with examples.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+</head>
+
+<!-- Load custom icons -->
+<div style="display: none;">
+    <object data="icons.svg" type="image/svg+xml"></object>
+</div>
+
+<body class="auto-theme">
+    <header class="main-header">
+        <nav class="navbar">
+            <div class="navbar-brand">
+                <a href="index.html">
+                    <svg class="logo-icon" width="40" height="40">
+                        <use href="#icon-music"></use>
+                    </svg>
+                    <span class="brand-text">Harmonia</span>
+                </a>
+            </div>
+            <ul class="navbar-nav">
+                <li><a href="index.html#features">Features</a></li>
+                <li><a href="commands.html" class="active">Commands</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="https://discord.com/oauth2/authorize?client_id=1409051024936669184" target="_blank" class="btn btn-primary">Add to Discord</a></li>
+            </ul>
+            <div class="theme-controls">
+                <div class="theme-selector">
+                    <button class="theme-toggle" id="theme-toggle">
+                        <svg width="20" height="20">
+                            <use href="#icon-palette"></use>
+                        </svg>
+                    </button>
+                    <div class="theme-menu" id="theme-menu">
+                        <button data-theme="auto" class="theme-option active">
+                            <svg width="16" height="16">
+                                <use href="#icon-settings"></use>
+                            </svg>
+                            Auto
+                        </button>
+                        <button data-theme="light" class="theme-option">
+                            <svg width="16" height="16">
+                                <use href="#icon-sun"></use>
+                            </svg>
+                            Light
+                        </button>
+                        <button data-theme="dark" class="theme-option">
+                            <svg width="16" height="16">
+                                <use href="#icon-moon"></use>
+                            </svg>
+                            Dark
+                        </button>
+                        <button data-theme="pink" class="theme-option">
+                            <svg width="16" height="16">
+                                <use href="#icon-star"></use>
+                            </svg>
+                            Pink
+                        </button>
+                        <button data-theme="classic" class="theme-option">
+                            <svg width="16" height="16">
+                                <use href="#icon-shield"></use>
+                            </svg>
+                            Classic
+                        </button>
+                    </div>
+                </div>
+                <button class="mobile-nav-toggle" id="mobile-nav-toggle">
+                    <svg width="24" height="24">
+                        <use href="#icon-menu"></use>
+                    </svg>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main">
+        <section class="page-header">
+            <div class="container">
+                <h1>Commands</h1>
+                <p class="page-subtitle">Complete list of all available commands for Harmonia Bot</p>
+            </div>
+        </section>
+
+        <section class="commands-section">
+            <div class="container">
+                <!-- Music Commands -->
+                <div class="command-category">
+                    <h2>
+                        <svg width="32" height="32" class="category-icon">
+                            <use href="#icon-music"></use>
+                        </svg>
+                        Music Commands
+                    </h2>
+                    <div class="command-list">
+                        <div class="command">
+                            <strong>.play [song/url]</strong> - Play a song from YouTube, Spotify, or other sources
+                        </div>
+                        <div class="command">
+                            <strong>.pause</strong> - Pause the current song
+                        </div>
+                        <div class="command">
+                            <strong>.resume</strong> - Resume playback
+                        </div>
+                        <div class="command">
+                            <strong>.skip</strong> - Skip to the next song in queue
+                        </div>
+                        <div class="command">
+                            <strong>.stop</strong> - Stop playback and clear the queue
+                        </div>
+                        <div class="command">
+                            <strong>.queue</strong> - Display the current song queue
+                        </div>
+                        <div class="command">
+                            <strong>.shuffle</strong> - Shuffle the current queue
+                        </div>
+                        <div class="command">
+                            <strong>.repeat [off/song/queue]</strong> - Set repeat mode
+                        </div>
+                        <div class="command">
+                            <strong>.volume [1-100]</strong> - Adjust playback volume
+                        </div>
+                    </div>
+                </div>
+                <!-- Utility Commands -->
+                <div class="command-category">
+                    <h2>
+                        <svg width="32" height="32" class="category-icon">
+                            <use href="#icon-settings"></use>
+                        </svg>
+                        Utility Commands
+                    </h2>
+                    <div class="command-list">
+                        <div class="command">
+                            <strong>.help [command]</strong> - Get help information
+                        </div>
+                        <div class="command">
+                            <strong>.ping</strong> - Check bot latency and response time
+                        </div> 
+                        <div class="command">
+                            <strong>.invite</strong> - Get bot invite link
+                        </div>
+                        <div class="command">
+                            <strong>.support</strong> - Get support server link
+                        </div>
+                        <div class="command">
+                            <strong>.stats</strong> - View bot statistics
+                        </div>
+                    </div>
+                </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta-section">
+            <div class="container">
+                <div class="cta-content">
+                    <h2>Ready to get started?</h2>
+                    <p>Add Harmonia to your Discord server and start enjoying high-quality music!</p>
+                    <a href="https://discord.com/oauth2/authorize?client_id=1409051024936669184" target="_blank" class="btn btn-lg btn-primary">
+                        <svg width="20" height="20">
+                            <use href="#icon-discord"></use>
+                        </svg>
+                        Add to Discord
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section about">
+                    <h3>About Harmonia</h3>
+                    <p>The ultimate Discord music bot with crystal-clear audio and powerful features.</p>
+                </div>
+                <div class="footer-section links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html#features">Features</a></li>
+                        <li><a href="commands.html">Commands</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                        <li><a href="terms.html">Terms of Service</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section social">
+                    <h3>Support</h3>
+                    <a href="https://discord.gg/5Zucnu4GPs" target="_blank">Discord Server</a>
+                    <a href="mailto:codexowner23@gmail.com">Email Support</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Harmonia Bot. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

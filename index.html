@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harmonia - Premium Discord Music Bot</title>
+    <meta name="description" content="Experience the ultimate Discord music bot. High-quality audio, queue management, and seamless playback from multiple sources.">
+    <meta name="keywords" content="Discord, Music Bot, Discord Bot, Music, Audio, Spotify, YouTube, SoundCloud">
+    <meta name="author" content="Harmonia Bot Team">
+
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Harmonia - Premium Discord Music Bot">
+    <meta property="og:description" content="Transform your Discord server with the most advanced music bot. Crystal-clear audio and powerful features.">
+    <meta property="og:image" content="https://harmonia.vercel.app/images/og-image.png">
+    <meta property="og:url" content="https://harmonia.vercel.app">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Harmonia Bot">
+
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Harmonia - Premium Discord Music Bot">
+    <meta name="twitter:description" content="High-quality music streaming, queue management, and more for your Discord server.">
+    <meta name="twitter:image" content="https://harmonia.vercel.app/images/twitter-image.png">
+
+    <!-- Favicon -->
+    <link rel="icon" href="harmonia_logo.png" type="image/x-icon">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="manifest" href="/site.webmanifest">
+
+    <!-- Font Awesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<!-- Load custom icons -->
+<!-- Removed: <div style="display: none;"> <object data="icons.svg" type="image/svg+xml"></object> </div> -->
+
+<body class="auto-theme">
+    <header class="main-header">
+        <nav class="navbar">
+            <div class="navbar-brand">
+                <a href="#">
+                    <!-- Replaced Font Awesome icon with the logo image -->
+                    <img src="harmonia_logo.png" alt="Harmonia Logo" class="logo-icon">
+                    <span class="brand-text">Harmonia</span>
+                </a>
+            </div>
+            <ul class="navbar-nav">
+                <li><a href="#features">Features</a></li>
+                <li><a href="commands.html">Commands</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="https://discord.com/oauth2/authorize?client_id=1409051024936669184" target="_blank" class="btn btn-primary">Add to Discord</a></li>
+            </ul>
+            <div class="theme-controls">
+                <div class="theme-selector">
+                    <button class="theme-toggle" id="theme-toggle">
+                        <i class="fa-solid fa-palette" style="font-size: 20px;"></i>
+                    </button>
+                    <div class="theme-menu" id="theme-menu">
+                        <button data-theme="auto" class="theme-option active">
+                            <i class="fa-solid fa-gear" style="font-size: 16px;"></i>
+                            Auto
+                        </button>
+                        <button data-theme="light" class="theme-option">
+                            <i class="fa-solid fa-sun" style="font-size: 16px;"></i>
+                            Light
+                        </button>
+                        <button data-theme="dark" class="theme-option">
+                            <i class="fa-solid fa-moon" style="font-size: 16px;"></i>
+                            Dark
+                        </button>
+                        <button data-theme="pink" class="theme-option">
+                            <i class="fa-solid fa-star" style="font-size: 16px;"></i>
+                            Pink
+                        </button>
+                        <button data-theme="classic" class="theme-option">
+                            <i class="fa-solid fa-shield-halved" style="font-size: 16px;"></i>
+                            Classic
+                        </button>
+                    </div>
+                </div>
+                <button class="mobile-nav-toggle" id="mobile-nav-toggle">
+                    <i class="fa-solid fa-bars" style="font-size: 24px;"></i>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero" class="hero-section">
+            <div class="container">
+                <div class="hero-content">
+                    <h1 class="hero-title">
+                        <span class="hero-accent">Premium Music</span><br>
+                        For Your Discord Server
+                    </h1>
+                    <p class="hero-subtitle">Crystal-clear audio, seamless playback, and powerful queue management. Transform your Discord server into the ultimate music destination.</p>
+                    <div class="hero-stats">
+                        <div class="stat">
+                            <i class="fa-solid fa-users stat-icon" style="font-size: 24px;"></i>
+                            <span class="stat-number">50K+</span>
+                            <span class="stat-label">Servers</span>
+                        </div>
+                        <div class="stat">
+                            <i class="fa-solid fa-music stat-icon" style="font-size: 24px;"></i>
+                            <span class="stat-number">1M+</span>
+                            <span class="stat-label">Songs Played</span>
+                        </div>
+                        <div class="stat">
+                            <i class="fa-solid fa-star stat-icon" style="font-size: 24px;"></i>
+                            <span class="stat-number">99.9%</span>
+                            <span class="stat-label">Uptime</span>
+                        </div>
+                    </div>
+                    <div class="hero-buttons">
+                        <a href="https://discord.com/oauth2/authorize?client_id=1409051024936669184" target="_blank" class="btn btn-lg btn-primary">
+                            <i class="fab fa-discord" style="font-size: 20px;"></i>
+                            Add to Discord
+                        </a>
+                        <a href="#features" class="btn btn-lg btn-secondary">
+                            <i class="fa-solid fa-play" style="font-size: 20px;"></i>
+                            See Features
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="music-player-demo">
+                        <div class="player-header">
+                            <i class="fa-solid fa-music player-logo" style="font-size: 32px;"></i>
+                            <span class="player-title">Now Playing</span>
+                        </div>
+                        <div class="track-info">
+                            <!-- Added the bot logo here -->
+                            <div class="track-cover">
+                                <img src="harmonia_logo.png" alt="Harmonia Logo" class="player-logo-img">
+                            </div>
+                            <div class="track-details">
+                                <div class="track-name">Awesome Song Title</div>
+                                <div class="track-artist">Amazing Artist</div>
+                            </div>
+                        </div>
+                        <div class="player-controls">
+                            <button class="control-btn">
+                                <i class="fa-solid fa-forward-step" style="font-size: 18px;"></i>
+                            </button>
+                            <button class="control-btn primary">
+                                <i class="fa-solid fa-pause" style="font-size: 24px;"></i>
+                            </button>
+                            <button class="control-btn">
+                                <i class="fa-solid fa-forward-step" style="font-size: 18px;"></i>
+                            </button>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="features" class="features-section">
+            <div class="container">
+                <h2 class="section-title">Why Choose Harmonia?</h2>
+                <p class="section-subtitle">Discover the features that make Harmonia the ultimate Discord music bot</p>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fa-solid fa-volume-high" style="font-size: 48px;"></i>
+                        </div>
+                        <h3 class="feature-title">Crystal Clear Audio</h3>
+                        <p class="feature-description">Experience pristine sound quality with our advanced audio processing. No lag, no distortion - just pure music.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fa-solid fa-list-music" style="font-size: 48px;"></i>
+                        </div>
+                        <h3 class="feature-title">Smart Playlists</h3>
+                        <p class="feature-description">Create, manage, and share custom playlists. Support for Spotify, YouTube, SoundCloud, and more.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fa-solid fa-list-ol" style="font-size: 48px;"></i>
+                        </div>
+                        <h3 class="feature-title">Advanced Queue System</h3>
+                        <p class="feature-description">Powerful queue management with shuffle, repeat, skip voting, and priority queuing for premium users.</p>
+                    </div>
+                     <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fa-solid fa-bolt" style="font-size: 48px;"></i>
+                        </div>
+                        <h3 class="feature-title">Lightning Fast</h3>
+                        <p class="feature-description">Ultra-low latency playback with 99.9% uptime. Your music starts playing instantly, every time.</p>
+                    </div>
+                     <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fa-solid fa-users" style="font-size: 48px;"></i>
+                        </div>
+                        <h3 class="feature-title">Multi-Server Support</h3>
+                        <p class="feature-description">Seamlessly play music across multiple voice channels and servers simultaneously without conflicts.</p>
+                    </div>
+                     <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fa-solid fa-gear" style="font-size: 48px;"></i>
+                        </div>
+                        <h3 class="feature-title">Fully Customizable</h3>
+                        <p class="feature-description">Customize permissions, commands, and behaviors to fit your server's unique needs and style.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <section id="about" class="about-section">
+            <div class="container">
+                 <h2 class="section-title">About Us</h2>
+                 <p class="section-subtitle">The team behind the bot.</p>
+                 <div class="about-content">
+                     <p>We are a passionate team of developers and Discord enthusiasts dedicated to creating the best tools for server management. Our goal is to provide a powerful, reliable, and user-friendly bot that enhances the Discord experience for everyone.</p>
+                 </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section about">
+                    <h3>Harmonia</h3>
+                    <p>Fell The Beats.</p>
+                </div>
+                <div class="footer-section links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="#commands">Commands</a></li>
+                        <li><a href="https://discord.gg/5Zucnu4GPs" target="_blank">Support Server</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                    </ul>
+                </div>
+                
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Harmonia. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
